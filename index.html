@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Datos en Bucle · Studio Publisher (posttk)</title>
+  <style>
+    :root { --bg:#12161f; --card:#1a202c; --border:#2c3548; --text:#eef2f7; --muted:#9aa5b8; --accent:#ffd147; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:820px; margin:0 auto; padding:56px 24px; }
+    .badge { display:inline-block; padding:4px 12px; border-radius:999px; background:rgba(255,209,71,.16); color:var(--accent); font-size:13px; font-weight:700; margin-bottom:14px; }
+    h1 { font-size:36px; margin:0 0 12px; }
+    p.lead { font-size:17px; color:var(--muted); margin:0 0 32px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-bottom:36px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; }
+    .card h3 { margin:0 0 8px; color:var(--accent); font-size:15px; }
+    .card p { margin:0; font-size:14px; color:var(--muted); }
+    footer { border-top:1px solid var(--border); padding-top:20px; display:flex; gap:20px; flex-wrap:wrap; font-size:14px; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Datos en Bucle · Creator Publishing Tool</span>
+    <h1>posttk — Publicador para Creadores</h1>
+    <p class="lead">
+      Herramienta de escritorio para previsualizar, editar descripciones, configurar privacidad e interacciones y publicar videos cortos educativos originales en TikTok e Instagram Reels.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>Vista previa y control total</h3>
+        <p>El creador revisa cada video vertical (1080×1920), edita el título/descripción y decide cuándo publicarlo.</p>
+      </div>
+      <div class="card">
+        <h3>Privacidad e interacciones</h3>
+        <p>Antes de cada subida, el creador selecciona privacidad (Público, Amigos o Solo yo) y activa o desactiva comentarios, dúos y stitch.</p>
+      </div>
+      <div class="card">
+        <h3>Uso seguro con OAuth</h3>
+        <p>Autenticación oficial de TikTok (Login Kit y Content Posting API). Las credenciales se almacenan localmente en el equipo del creador.</p>
+      </div>
+    </div>
+    <footer>
+      <a href="./terms.html">Terms of Service (Términos de Servicio)</a>
+      <a href="./privacy.html">Privacy Policy (Política de Privacidad)</a>
+    </footer>
+  </div>
+</body>
+</html>
